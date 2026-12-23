@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import { useParams } from 'react-router';
 
+import formatYear from '../../../lib/format-year.js';
 import { capitalise } from '../../../lib/strings.js';
 import { useGetMaterialQuery } from '../../../redux/slices/api.js';
 import {
@@ -53,7 +54,7 @@ const Material = () => {
 
 				{year && (
 					<InstanceFacet labelText="Year">
-						<>{year}</>
+						<>{formatYear(year)}</>
 					</InstanceFacet>
 				)}
 
